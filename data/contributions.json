@@ -1,43 +1,15 @@
 {
   "username": "161seconds",
-  "updated_at": "2026-12-19T12:00:10.872904+00:00",
-  "total": 2581,
-  "daily_avg": 6.96,
-  "current_streak": 4,
+  "updated_at": "2026-12-20T12:10:34.116323+00:00",
+  "total": 2582,
+  "daily_avg": 7.07,
+  "current_streak": 5,
   "longest_streak": 105,
   "best_day": {
     "date": "2026-06-01",
     "count": 51
   },
   "days": [
-    {
-      "date": "2025-12-14",
-      "count": 0
-    },
-    {
-      "date": "2025-12-15",
-      "count": 0
-    },
-    {
-      "date": "2025-12-16",
-      "count": 0
-    },
-    {
-      "date": "2025-12-17",
-      "count": 0
-    },
-    {
-      "date": "2025-12-18",
-      "count": 0
-    },
-    {
-      "date": "2025-12-19",
-      "count": 0
-    },
-    {
-      "date": "2025-12-20",
-      "count": 0
-    },
     {
       "date": "2025-12-21",
       "count": 0
@@ -1492,6 +1464,10 @@
     },
     {
       "date": "2026-12-19",
+      "count": 1
+    },
+    {
+      "date": "2026-12-20",
       "count": 0
     }
   ]
