@@ -303,8 +303,8 @@ card('footer', 'full', 104, 'git push origin main · Everything up-to-date', p =
 function displayCard({ id, alt, url, size }) {
   const path = `profile/cards/${id}`;
   const width = { full: '100%', half: '49%', button: '23%' }[size];
-  const picture = `<picture><source media="(prefers-color-scheme: dark)" srcset="${path}-dark.svg"><img src="${path}-light.svg" width="${width}" alt="${escape(alt)}"></picture>`;
-  return url ? `<a href="${escape(url)}">${picture}</a>` : picture;
+  const image = `<img src="${path}-dark.svg" width="${width}" alt="${escape(alt)}">`;
+  return url ? `<a href="${escape(url)}">${image}</a>` : image;
 }
 
 await mkdir(cardsDir, { recursive: true });

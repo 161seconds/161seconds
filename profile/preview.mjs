@@ -10,7 +10,7 @@ createServer(async (req, res) => {
     if (req.url === '/') {
       const readme = await readFile(new URL('README.md', root), 'utf8');
       const sections = ['light', 'dark'].map(theme => {
-        const markup = readme.replace(/<source[^>]+>/g, '').replace(/-light\.svg(?=")/g, `-${theme}.svg`);
+        const markup = readme.replace(/-dark\.svg(?=")/g, `-${theme}.svg`);
         return `<section class="${theme}"><article><h1>${theme} preview</h1>${markup}</article></section>`;
       }).join('');
       res.setHeader('Content-Type', 'text/html; charset=utf-8');
