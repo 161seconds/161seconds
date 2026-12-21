@@ -1,0 +1,72 @@
+{
+  "username": "161seconds",
+  "name": "BAO",
+  "role": "Backend developer building APIs and real-time systems",
+  "location": "Vietnam",
+  "accent": "#10B981",
+  "photo": {
+    "path": "avatar.png",
+    "crop": { "left": 62, "top": 38, "width": 620, "height": 620 },
+    "outline": [[6,15],[7,9],[10,5],[15,3],[20,2],[26,4],[31,8],[34,13],[33,20],[32,22],[32,25],[30,29],[27,34],[23,38],[17,38],[13,34],[10,29],[8,26],[8,22]]
+  },
+  "about": [
+    { "date": "2026-12-21", "message": "docs: update FAP Extension README and English descriptions" },
+    { "date": "2026-12-03", "message": "learn: explore Supabase from C#" },
+    { "date": "2026-11-11", "message": "ship: update the Revision Documents collection" },
+    { "date": "2025-06-20", "message": "init: join GitHub as 161seconds" }
+  ],
+  "stack": [
+    { "name": "C#", "icon": "siDotnet" },
+    { "name": "ASP.NET", "icon": "siDotnet" },
+    { "name": "PostgreSQL", "icon": "siPostgresql" },
+    { "name": "MongoDB", "icon": "siMongodb" },
+    { "name": "Docker", "icon": "siDocker" },
+    { "name": "Redis", "icon": "siRedis" },
+    { "name": "Python", "icon": "siPython" },
+    { "name": "TypeScript", "icon": "siTypescript" },
+    { "name": "JavaScript", "icon": "siJavascript" },
+    { "name": "Next.js", "icon": "siNextdotjs" },
+    { "name": "FastAPI", "icon": "siFastapi" },
+    { "name": "Supabase", "icon": "siSupabase" },
+    { "name": "SignalR", "icon": "" },
+    { "name": "Git", "icon": "siGit" },
+    { "name": "GH Actions", "icon": "siGithubactions" },
+    { "name": "Vercel", "icon": "siVercel" }
+  ],
+  "projects": [
+    {
+      "name": "fap-extension",
+      "url": "https://github.com/161seconds/fap-extension",
+      "description": "Browse FPT timetables, exams, attendance, and grades offline.",
+      "language": "TypeScript",
+      "tags": ["Chrome & Brave", "Offline"]
+    },
+    {
+      "name": "shuttle-sync",
+      "url": "https://github.com/161seconds/shuttle-sync",
+      "description": "Sports court booking and club management with live updates.",
+      "language": "TypeScript",
+      "tags": [".NET", "SignalR", "MongoDB"]
+    },
+    {
+      "name": "one61-rag",
+      "url": "https://github.com/161seconds/one61-rag",
+      "description": "Logistics assistant with warehouse queries and cited answers.",
+      "language": "Python",
+      "tags": ["FastAPI", "RAG", "PostgreSQL"]
+    },
+    {
+      "name": "revision-document",
+      "url": "https://github.com/161seconds/revision-document",
+      "description": "Engineering revision notes, cheat sheets, and practice labs.",
+      "language": "JavaScript",
+      "tags": ["Study notes", "Runnable labs"]
+    }
+  ],
+  "links": [
+    { "name": "Instagram", "icon": "siInstagram", "url": "https://www.instagram.com/_baoo.161_/" },
+    { "name": "GitHub", "icon": "siGithub", "url": "https://github.com/161seconds" },
+    { "name": "LinkedIn", "icon": "", "url": "https://www.linkedin.com/in/b%E1%BA%A3o-qu%E1%BB%91c-411506369/" },
+    { "name": "Email", "icon": "", "url": "mailto:baonvq161@gmail.com" }
+  ]
+}
