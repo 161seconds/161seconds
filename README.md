@@ -20,6 +20,16 @@ I'm a third-year student in Vietnam building **APIs, data-driven applications, a
     </td>
   </tr>
   <tr>
+    <td colspan="2">
+      <code>TEAM PROJECT / .NET + REACT</code>
+      <h3><a href="https://github.com/HKBDU/Meetly">Meetly</a></h3>
+      <p>A group scheduling app: create a poll, share one link, and find the best time on a live availability heatmap. No sign-up required.</p>
+      <p><strong>My contributions:</strong> layered solution setup, EF Core data model, event scheduling APIs, multi-slot finalization, and Google Meet link creation.</p>
+      <p><code>.NET 8</code> <code>EF Core</code> <code>PostgreSQL</code> <code>SignalR</code> <code>React</code></p>
+      <p><a href="https://meetlyvn.vercel.app">Live app</a> · <a href="https://github.com/HKBDU/Meetly#architecture">Architecture</a> · <a href="https://github.com/HKBDU/Meetly/tree/main/backend/src/Meetly.Service">Business logic</a> · <a href="https://github.com/HKBDU/Meetly/tree/main/backend/tests/Meetly.Api.Tests">Tests</a></p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <code>REAL-TIME SYSTEMS</code>
       <h3><a href="https://github.com/161seconds/gps">GPS Realtime</a></h3>
